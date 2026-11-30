@@ -478,9 +478,9 @@ config/xaero/world-map/common.cfg|b5ddb993fe4200e02fec18254463b2c2|141
 config/xaero/world-map/profiles/default.cfg|f4151e7df2284ff2ab24bef0ca2365c2|1379
 config/xaero/world-map/server_profiles/default.cfg|a7ba1c4e531ad6afe1fa89e86f7dfd6f|75
 config/xaerohud.txt|23373417dcc33888863994d8ddf783d1|123
-config/xaerominimap.txt|aa69b922b841592cc5e76853a22a8649|2320
+config/xaerominimap.txt|aa62ef42de97e02a856288868ddb6c6d|2321
 config/xaeropatreon.txt|d41d8cd98f00b204e9800998ecf8427e|0
-config/xaeroworldmap.txt|b1b0f7a20f105f5662e3abc3cf61cf9c|445
+config/xaeroworldmap.txt|bc11169635f671c4f178593fb458f23b|446
 resourcepacks/YunavitMenu.zip|df1e9204e6430639a7d8f0484da24616|1071196
 resourcepacks/shrift-0-standart.zip|03a5ed6dff52e700f05ac60f643ad04e|11526
 servers.dat|a13532e36c4f26784a22b1e64b2a16c5|73
