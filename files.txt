@@ -82,9 +82,9 @@ mods/smoothbedrock-1.12.2-3.0.0.129.jar|7f4fa54dda326f7cf8524debdaeec120|3821
 mods/sonarcore-1.12.2-5.0.19-20.jar|02c6264bdfa66c5895aed1d739109420|1160618
 mods/thermalexpansion-1.12.2-5.5.7.1-universal.jar|0bf91e166b05e83d22455a9c7ec395bb|2345139
 mods/thermalfoundation-1.12.2-2.6.7.1-universal.jar|6eca041bbf28949b60ecf1179d561156|2219736
-mods/xaerolib-forge-1.12.2-1.1.0.jar|56937f0da869cd049d0a3880fff4d485|597314
-mods/xaerominimap-forge-1.12.2-25.3.13.jar|a89f5337f38a41e2ab4566536b487ed6|1992503
-mods/xaeroworldmap-forge-1.12.2-1.40.16.jar|d965a089810171a6056ef407ed9e35b5|924972
+mods/xaerolib-forge-1.12.2-1.7.3.jar|1514d7b54e4c4b6d291ac10047046d9c|617566
+mods/xaerominimap-forge-1.12.2-26.6.0.jar|d4fb3d6688b255c9acb564db37c3eb0d|2030024
+mods/xaeroworldmap-forge-1.12.2-1.47.0.jar|5de2d0a956c06f45e05af72aafb731d7|943127
 config/AE2Stuff/readme.txt|63bcba4e2c7ce2bc67fc6caf1d7ef8fc|200
 config/AE2WirelessTerminals.cfg|ae8fe59efc8bea1e89ba8dcd3e9bcfb2|1782
 config/AppliedEnergistics2/AppliedEnergistics2.cfg|800b7ade87ecab3d29ff8488d77aef28|16921
