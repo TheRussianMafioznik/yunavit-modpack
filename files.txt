@@ -32,7 +32,7 @@ mods/FutureVersions v1.3.1.jar|e2d83e1bb81d3c4f3a1c905a52cdaade|10011886
 mods/HBM-Ruins-Pack-1.12.2_beta5.jar|c609b97c30250ccf1268d7ee25365d15|234082
 mods/Hwyla-1.8.26-B41_1.12.2.jar|bca1c069d9171d331d211d24e8a3b770|453778
 mods/JustEnoughEnergistics-1.12.2-1.0.8.jar|be626dce632db45ab61512e5a6d9cdd7|22714
-mods/JustEnoughIDs-1.0.3-55.jar|ac6f54cb5478dd3d0147aedbfe782d5d|982320
+mods/JustEnoughIDs-1.0.4-SNAPSHOT-thin.jar|37e51cc969075617051b228f6c6981d2|99591
 mods/JustEnoughResources-1.12.2-0.9.3.203.jar|b49c004480296133bbd6f1ccea7f2763|222318
 mods/MCMultiPart-2.5.3.jar|47987d111d6f1e48403bc3cbb23f5503|173426
 mods/MSFH_1.0.6.jar|0b213b7922211bbee8ed80468acee519|87429
