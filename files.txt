@@ -37,7 +37,7 @@ mods/JustEnoughResources-1.12.2-0.9.3.203.jar|b49c004480296133bbd6f1ccea7f2763|2
 mods/MCMultiPart-2.5.3.jar|47987d111d6f1e48403bc3cbb23f5503|173426
 mods/MSFH_1.0.6.jar|0b213b7922211bbee8ed80468acee519|87429
 mods/MouseTweaks-2.10-mc1.12.2.jar|e4dcbf47c3f99a780681e3a3a9fcf9e9|75170
-mods/MyHBM-1.12.2-1.4.1.jar|ad1daa72db36493c0bc048ae446a44f6|62875728
+mods/MyHBM-1.12.2-1.4.1.jar|b26b4c36d401688e200f7e317aab15d4|62879369
 mods/NTMstructure 1.12.2 2.0.jar|d3b23fd6e84c011243e9de18abd0b6c7|1208033
 mods/NaturesCompass-1.12.2-1.8.5.jar|3dbb990c72a185c9b9aeca7f3094eb21|196434
 mods/Nothirium-1.12.2-0.4.9-beta.jar|e85f6ee932c3ab8057ea67c8d3059599|208286
