@@ -29,12 +29,13 @@ mods/Fluid Craft for AE2-2.6.6-r.jar|c58975bc80fa95c798a62e946c1fdd22|686935
 mods/Forgelin-1.8.4.jar|2da79fce72265eab0541e565636d389d|6278399
 mods/Future-MC-0.2.21.jar|b32135b861aae5080f25496d78ab8d37|19985643
 mods/Hwyla-1.8.26-B41_1.12.2.jar|bca1c069d9171d331d211d24e8a3b770|453778
+mods/InventoryTweaks-1.63.jar|1e2e33e5710394252abc4b014bc3dcbd|263258
 mods/JustEnoughEnergistics-1.12.2-1.0.8.jar|be626dce632db45ab61512e5a6d9cdd7|22714
 mods/JustEnoughIDs-1.0.4-SNAPSHOT-thin.jar|37e51cc969075617051b228f6c6981d2|99591
 mods/JustEnoughResources-1.12.2-0.9.3.203.jar|b49c004480296133bbd6f1ccea7f2763|222318
 mods/MCMultiPart-2.5.3.jar|47987d111d6f1e48403bc3cbb23f5503|173426
 mods/MouseTweaks-2.10-mc1.12.2.jar|e4dcbf47c3f99a780681e3a3a9fcf9e9|75170
-mods/MyHBM-1.12.2-1.4.1.jar|f67e0600d219ca55d5ec6fe3342b939b|63848692
+mods/MyHBM-1.12.2-1.4.1.jar|8530eb8a0ff38e3b979ebe7f7d823445|63848937
 mods/NaturesCompass-1.12.2-1.8.5.jar|3dbb990c72a185c9b9aeca7f3094eb21|196434
 mods/Nothirium-1.12.2-0.4.9-beta.jar|e85f6ee932c3ab8057ea67c8d3059599|208286
 mods/OptiFine-1.12.2_HD_U_G5.jar|92a619d468d9576a531a7ca8908669e2|2457427
