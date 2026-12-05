@@ -35,7 +35,7 @@ mods/JustEnoughIDs-1.0.4-SNAPSHOT-thin.jar|37e51cc969075617051b228f6c6981d2|9959
 mods/JustEnoughResources-1.12.2-0.9.3.203.jar|b49c004480296133bbd6f1ccea7f2763|222318
 mods/MCMultiPart-2.5.3.jar|47987d111d6f1e48403bc3cbb23f5503|173426
 mods/MouseTweaks-2.10-mc1.12.2.jar|e4dcbf47c3f99a780681e3a3a9fcf9e9|75170
-mods/MyHBM-1.12.2-1.4.1.jar|8530eb8a0ff38e3b979ebe7f7d823445|63848937
+mods/MyHBM-1.12.2-1.4.1.jar|d0372f1d0ca75a229cd457284c019540|63848861
 mods/NaturesCompass-1.12.2-1.8.5.jar|3dbb990c72a185c9b9aeca7f3094eb21|196434
 mods/Nothirium-1.12.2-0.4.9-beta.jar|e85f6ee932c3ab8057ea67c8d3059599|208286
 mods/OptiFine-1.12.2_HD_U_G5.jar|92a619d468d9576a531a7ca8908669e2|2457427
