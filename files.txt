@@ -28,17 +28,13 @@ mods/FastWorkbench.jar|06eb9174804717d1f8f42366fe6002d4|26635
 mods/Fluid Craft for AE2-2.6.6-r.jar|c58975bc80fa95c798a62e946c1fdd22|686935
 mods/Forgelin-1.8.4.jar|2da79fce72265eab0541e565636d389d|6278399
 mods/Future-MC-0.2.21.jar|b32135b861aae5080f25496d78ab8d37|19985643
-mods/FutureVersions v1.3.1.jar|e2d83e1bb81d3c4f3a1c905a52cdaade|10011886
-mods/HBM-Ruins-Pack-1.12.2_beta5.jar|c609b97c30250ccf1268d7ee25365d15|234082
 mods/Hwyla-1.8.26-B41_1.12.2.jar|bca1c069d9171d331d211d24e8a3b770|453778
 mods/JustEnoughEnergistics-1.12.2-1.0.8.jar|be626dce632db45ab61512e5a6d9cdd7|22714
 mods/JustEnoughIDs-1.0.4-SNAPSHOT-thin.jar|37e51cc969075617051b228f6c6981d2|99591
 mods/JustEnoughResources-1.12.2-0.9.3.203.jar|b49c004480296133bbd6f1ccea7f2763|222318
 mods/MCMultiPart-2.5.3.jar|47987d111d6f1e48403bc3cbb23f5503|173426
-mods/MSFH_1.0.6.jar|0b213b7922211bbee8ed80468acee519|87429
 mods/MouseTweaks-2.10-mc1.12.2.jar|e4dcbf47c3f99a780681e3a3a9fcf9e9|75170
-mods/MyHBM-1.12.2-1.4.1.jar|b26b4c36d401688e200f7e317aab15d4|62879369
-mods/NTMstructure 1.12.2 2.0.jar|d3b23fd6e84c011243e9de18abd0b6c7|1208033
+mods/MyHBM-1.12.2-1.4.1.jar|f67e0600d219ca55d5ec6fe3342b939b|63848692
 mods/NaturesCompass-1.12.2-1.8.5.jar|3dbb990c72a185c9b9aeca7f3094eb21|196434
 mods/Nothirium-1.12.2-0.4.9-beta.jar|e85f6ee932c3ab8057ea67c8d3059599|208286
 mods/OptiFine-1.12.2_HD_U_G5.jar|92a619d468d9576a531a7ca8908669e2|2457427
@@ -66,7 +62,6 @@ mods/effortlessbuilding-1.12.2-2.16.jar|9167da7c02dbf88583550d8ea3920742|468802
 mods/foamfix-0.10.15-1.12.2.jar|6e09e228316900fc2c1d74e18a8b790f|229335
 mods/gravestone-1.10.2-1.12.2.jar|c6499e99f1a7bccff8cb2e6c0cc28eeb|77156
 mods/instantunify-1.12.2-1.1.2.jar|edd6718ffee3f11039c146d0cba47424|10301
-mods/inventorytweaks-1.64dev.151.jar|eff5b44c2e1019a262eafd0aaad4c4a9|286144
 mods/ironchest-1.12.2-7.0.72.847.jar|743179bc3a8f50751efbb019acc759a9|956692
 mods/jei_1.12.2-4.16.1.301.jar|1dee4be93d666e2228039c551e927b35|653211
 mods/memory_repo/com/enderio/core/EnderCore/1.12.2-0.5.78/EnderCore-1.12.2-0.5.78-core.jar|d9ea65a980f00ea26899e101d0048bb0|39575
@@ -336,7 +331,7 @@ config/fastfurnace.cfg|5c24adce255791a4127a0ccca22265ca|138
 config/fastleafdecay.cfg|d5691b376d15d7e9565630f55fa8f8f5|669
 config/findme.cfg|8f12fb0cee670232d7f5b585fea30c6d|137
 config/foamfix.cfg|1ef78044682e454cf2831acf5c05aba0|7739
-config/forge.cfg|627883070e687d47ef25b51e70100b14|3863
+config/forge.cfg|b32cc78185b60bb0c1c9682d91c05140|3862
 config/forgeChunkLoading.cfg|255d6e9355788641e30db10e3c0b8551|2155
 config/fpsreducer/fpsreducer.cfg|7ba8322e1607b36d50cfb857dffc7711|3245
 config/futuremc/futuremc.cfg|099884a4d0a5e637205db8e1a5d04669|25388
