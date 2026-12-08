@@ -76,6 +76,7 @@ mods/redstoneflux-1.12-2.1.1.1-universal.jar|93b1715f05be1878da93fca36dd37f2a|31
 mods/simpleharvest.jar|8ef6ee47c9bdcf8d8112af528ddc08c4|6136
 mods/smoothbedrock-1.12.2-3.0.0.129.jar|7f4fa54dda326f7cf8524debdaeec120|3821
 mods/sonarcore-1.12.2-5.0.19-20.jar|02c6264bdfa66c5895aed1d739109420|1160618
+mods/theoneprobe-1.12-1.4.28.jar|63849a13a822b3b56308245eb8074a7e|301893
 mods/thermalexpansion-1.12.2-5.5.7.1-universal.jar|0bf91e166b05e83d22455a9c7ec395bb|2345139
 mods/thermalfoundation-1.12.2-2.6.7.1-universal.jar|6eca041bbf28949b60ecf1179d561156|2219736
 mods/xaerolib-forge-1.12.2-1.7.3.jar|1514d7b54e4c4b6d291ac10047046d9c|617566
